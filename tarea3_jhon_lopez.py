@@ -38,7 +38,8 @@ print("=== CONSULTA SEGURA DE REGISTROS MPU6050 ===")
 
 while intentos < MAX_INTENTOS:
 
-    clave = input("\nIngrese dirección hexadecimal o nombre de registro: ").strip()
+    clave = input(
+        "\nIngrese dirección hexadecimal o nombre de registro: ").strip()
     intentos += 1
 
     resultado = registro_mpu.get(clave)
@@ -65,4 +66,3 @@ while intentos < MAX_INTENTOS:
 
 if intentos == MAX_INTENTOS and not resultado:
     print("\nLímite de intentos alcanzado. Finalizando consulta segura.")
-    

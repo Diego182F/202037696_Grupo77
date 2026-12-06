@@ -17,4 +17,3 @@ while chequeo_baterias:
     else:
         print("Protección: Disipador térmico activado")
         voltios -= 1.5
-
